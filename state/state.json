@@ -3,7 +3,7 @@
   "session": "momentum-365:BTC",
   "startedAt": 1792140360205,
   "startPriceUsdt": 82367.99,
-  "lastCandleTime": 1797638400000,
+  "lastCandleTime": 1797724800000,
   "wallet": {
     "cash": 500,
     "qty": 0,
@@ -14,7 +14,7 @@
     "tdsRefunded": 0
   },
   "trades": [],
-  "lastAction": "In cash · price $47,601 is below $90,240 from 365 days ago",
+  "lastAction": "In cash · price $46,443 is below $88,361 from 365 days ago",
   "decisions": [
     {
       "at": "2026-10-19T01:12:40.862Z",
@@ -87,6 +87,14 @@
       "action": "none",
       "priceUsdt": 47753.41,
       "reason": "price $47,601 is below $90,240 from 365 days ago"
+    },
+    {
+      "at": "2026-12-21T05:23:25.660Z",
+      "candle": "2026-12-20",
+      "hold": false,
+      "action": "none",
+      "priceUsdt": 45586.74,
+      "reason": "price $46,443 is below $88,361 from 365 days ago"
     }
   ]
 }
