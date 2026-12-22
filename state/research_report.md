@@ -1,4 +1,4 @@
-# Research results (2026-12-15)
+# Research results (2026-12-22)
 
 Start ₹500, all costs and Indian tax included. Settings chosen walk-forward (past data only).
 
@@ -6,12 +6,12 @@ Start ₹500, all costs and Indian tax included. Settings chosen walk-forward (p
 
 | Rule | ₹500 → | Lowest | Worst drop | 2x within 1y | Median days to 2x | Trades/yr |
 |---|---|---|---|---|---|---|
-| Buy & hold | ₹2,336 | ₹333 | -73% | 30% | 376 | 0.1 |
+| Buy & hold | ₹2,303 | ₹333 | -73% | 30% | 376 | 0.1 |
 | Trend filter | ₹834 | ₹446 | -78% | 20% | 283 | 6.6 |
-| Average crossover | ₹319 | ₹260 | -71% | 14% | 380 | 3 |
+| Average crossover | ₹319 | ₹260 | -71% | 13% | 380 | 3 |
 | Breakout | ₹928 | ₹425 | -62% | 16% | 311 | 2.9 |
 | Momentum (weekly) | ₹2,037 | ₹325 | -60% | 25% | 448 | 1.7 |
-| Fear & Greed (market mood) | ₹204 | ₹191 | -77% | 0% | 614 | 0.7 |
+| Fear & Greed (market mood) | ₹201 | ₹191 | -77% | 0% | 614 | 0.7 |
 | Rotation (strongest of 5 coins) | ₹-385 | ₹-406 | -112% | 49% | 209 | 5.9 |
 | Your live bot: 365-day momentum, checked weekly | ₹4,743 | ₹325 | -50% | 28% | 467 | 0.6 |
 
@@ -19,12 +19,12 @@ Start ₹500, all costs and Indian tax included. Settings chosen walk-forward (p
 
 | Rule | ₹500 → | Lowest | Worst drop | 2x within 1y | Median days to 2x | Trades/yr |
 |---|---|---|---|---|---|---|
-| Buy & hold | ₹3,833 | ₹416 | -78% | 27% | 238 | 0.1 |
+| Buy & hold | ₹4,106 | ₹416 | -78% | 27% | 238 | 0.1 |
 | Trend filter | ₹1,685 | ₹304 | -68% | 17% | 193 | 7 |
 | Average crossover | ₹3,525 | ₹481 | -59% | 17% | 160 | 3.2 |
 | Breakout | ₹2,375 | ₹263 | -59% | 20% | 177 | 2.4 |
 | Momentum (weekly) | ₹3,747 | ₹367 | -63% | 21% | 249 | 2 |
-| Fear & Greed (market mood) | ₹244 | ₹183 | -80% | 3% | 989 | 0.7 |
+| Fear & Greed (market mood) | ₹262 | ₹183 | -80% | 3% | 989 | 0.7 |
 | Rotation (strongest of 5 coins) | ₹-385 | ₹-406 | -112% | 49% | 209 | 5.9 |
 | Your live bot: 365-day momentum, checked weekly | ₹3,699 | ₹367 | -56% | 23% | 187 | 1.3 |
 
@@ -32,12 +32,12 @@ Start ₹500, all costs and Indian tax included. Settings chosen walk-forward (p
 
 | Rule | ₹500 → | Lowest | Worst drop | 2x within 1y | Median days to 2x | Trades/yr |
 |---|---|---|---|---|---|---|
-| Buy & hold | ₹11,038 | ₹336 | -70% | 32% | 454 | 0.1 |
-| Trend filter | ₹9,798 | ₹370 | -49% | 22% | 330 | 9.4 |
+| Buy & hold | ₹11,193 | ₹336 | -70% | 32% | 454 | 0.1 |
+| Trend filter | ₹9,798 | ₹370 | -49% | 21% | 330 | 9.3 |
 | Average crossover | ₹5,428 | ₹180 | -65% | 24% | 839 | 3 |
 | Breakout | ₹6,326 | ₹493 | -48% | 27% | 264 | 3.7 |
 | Momentum (weekly) | ₹4,281 | ₹490 | -71% | 20% | 291 | 2.4 |
-| Fear & Greed (market mood) | ₹240 | ₹186 | -69% | 0% | 838 | 0.7 |
+| Fear & Greed (market mood) | ₹244 | ₹186 | -69% | 0% | 838 | 0.7 |
 | Rotation (strongest of 5 coins) | ₹-385 | ₹-406 | -112% | 49% | 209 | 5.9 |
 | Your live bot: 365-day momentum, checked weekly | ₹3,022 | ₹303 | -70% | 19% | 514 | 2.4 |
 
@@ -45,25 +45,25 @@ Start ₹500, all costs and Indian tax included. Settings chosen walk-forward (p
 
 | Rule | ₹500 → | Lowest | Worst drop | 2x within 1y | Median days to 2x | Trades/yr |
 |---|---|---|---|---|---|---|
-| Buy & hold | ₹164 | ₹28 | -95% | 31% | 298 | 0.2 |
+| Buy & hold | ₹170 | ₹28 | -95% | 31% | 298 | 0.2 |
 | Trend filter | ₹214 | ₹175 | -83% | 22% | 452 | 10.5 |
-| Average crossover | ₹435 | ₹137 | -77% | 26% | 333 | 5.5 |
-| Breakout | ₹1,286 | ₹350 | -41% | 26% | 365 | 1.2 |
+| Average crossover | ₹435 | ₹137 | -77% | 25% | 333 | 5.4 |
+| Breakout | ₹1,286 | ₹350 | -41% | 25% | 365 | 1.2 |
 | Momentum (weekly) | ₹694 | ₹367 | -72% | 28% | 321 | 2 |
-| Fear & Greed (market mood) | ₹41 | ₹32 | -94% | 2% | 554 | 0.8 |
-| Rotation (strongest of 5 coins) | ₹302 | ₹82 | -84% | 41% | 267 | 16 |
-| Your live bot: 365-day momentum, checked weekly | ₹181 | ₹82 | -84% | 29% | 302 | 1.8 |
+| Fear & Greed (market mood) | ₹42 | ₹32 | -94% | 2% | 554 | 0.8 |
+| Rotation (strongest of 5 coins) | ₹302 | ₹82 | -84% | 40% | 267 | 15.9 |
+| Your live bot: 365-day momentum, checked weekly | ₹181 | ₹82 | -84% | 28% | 302 | 1.8 |
 
 ## XRP (from 2020-01-01)
 
 | Rule | ₹500 → | Lowest | Worst drop | 2x within 1y | Median days to 2x | Trades/yr |
 |---|---|---|---|---|---|---|
-| Buy & hold | ₹1,483 | ₹350 | -79% | 40% | 386 | 0.1 |
+| Buy & hold | ₹1,498 | ₹350 | -79% | 40% | 386 | 0.1 |
 | Trend filter | ₹54 | ₹54 | -97% | 34% | 250 | 11.5 |
-| Average crossover | ₹149 | ₹137 | -75% | 22% | 152 | 5 |
+| Average crossover | ₹149 | ₹137 | -75% | 21% | 152 | 5 |
 | Breakout | ₹525 | ₹181 | -83% | 31% | 390 | 2.9 |
 | Momentum (weekly) | ₹792 | ₹368 | -72% | 23% | 575 | 2.3 |
-| Fear & Greed (market mood) | ₹157 | ₹155 | -77% | 1% | 900 | 1.2 |
+| Fear & Greed (market mood) | ₹159 | ₹155 | -77% | 1% | 900 | 1.1 |
 | Rotation (strongest of 5 coins) | ₹-385 | ₹-406 | -112% | 49% | 209 | 5.9 |
 | Your live bot: 365-day momentum, checked weekly | ₹1,189 | ₹312 | -67% | 23% | 432 | 1.3 |
 
